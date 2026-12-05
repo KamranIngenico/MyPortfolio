@@ -1,0 +1,653 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kamran Khan — Senior UI/UX &amp; Product Designer</title>
+  <meta name="description" content="Portfolio of Kamran Khan, Senior UI/UX & Product Designer crafting quiet, resilient interfaces and design systems for ambitious digital products." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Scroll progress hairline -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Sticky Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Kamran Khan Home">
+        <span class="brand-monogram">KK<span class="accent-dot">.</span></span>
+        <span class="brand-meta">
+          <span class="brand-name">Kamran Khan</span>
+          <span class="brand-role">UI/UX &amp; Product Designer</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#work">Work</a>
+        <a href="#process">Process</a>
+        <a href="#capabilities">Capabilities</a>
+        <a href="#about">About</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#contact" class="btn btn-primary btn-sm">
+          <span>Start a project</span>
+          <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M3.5 12.5L12.5 3.5M12.5 3.5H5.5M12.5 3.5V10.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobileNav">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav" id="mobileNav" hidden>
+      <nav aria-label="Mobile Navigation">
+        <a href="#work" class="mobile-link">Selected Work</a>
+        <a href="#process" class="mobile-link">Design Process</a>
+        <a href="#capabilities" class="mobile-link">Capabilities</a>
+        <a href="#about" class="mobile-link">About &amp; Experience</a>
+        <a href="#contact" class="btn btn-primary mobile-cta">Start a project</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="availability-pill reveal">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span class="mono-label">Available for select Q1 2027 engagements</span>
+          </div>
+
+          <h1 class="hero-title reveal">
+            Designing <em>quiet, resilient</em> interfaces for complex products.
+          </h1>
+
+          <p class="hero-subtitle reveal">
+            I’m Kamran Khan — a Senior UI/UX &amp; Product Designer partnering with founders and product teams to turn ambiguous workflows into effortless, high-craft digital systems.
+          </p>
+
+          <div class="hero-ctas reveal">
+            <a href="#work" class="btn btn-primary">
+              <span>Explore selected work</span>
+              <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M8 3.5V12.5M8 12.5L3.5 8M8 12.5L12.5 8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary">
+              <span>Book a discovery call</span>
+            </a>
+          </div>
+
+          <dl class="hero-metrics reveal">
+            <div class="metric-item">
+              <dt class="mono-label">Experience</dt>
+              <dd>8+ Years</dd>
+            </div>
+            <div class="metric-item">
+              <dt class="mono-label">Shipped</dt>
+              <dd>34 Products</dd>
+            </div>
+            <div class="metric-item">
+              <dt class="mono-label">Focus</dt>
+              <dd>0→1 &amp; Systems</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero-visual reveal">
+          <figure class="hero-frame">
+            <div class="hero-studio" id="heroStudio" data-grid="off">
+              <div class="studio-grid-overlay" aria-hidden="true">
+                <span></span><span></span><span></span><span></span>
+                <span></span><span></span><span></span><span></span>
+              </div>
+
+              <div class="studio-topbar">
+                <span class="mono-label">SYSTEM SPEC · 2026</span>
+                <button type="button" class="studio-grid-btn" id="toggleGridBtn" aria-pressed="false">
+                  <span class="grid-dot" aria-hidden="true"></span>
+                  <span>Show grid</span>
+                </button>
+              </div>
+
+              <div class="studio-stage">
+                <!-- Travertine Typography Specimen Card -->
+                <div class="studio-card studio-card-stone">
+                  <div class="studio-card-head">
+                    <span class="mono-label">TYPE SCALE</span>
+                    <span class="mono-label">1.250×</span>
+                  </div>
+                  <div class="studio-specimen">
+                    <span class="specimen-glyph">Aa</span>
+                    <div class="specimen-meta">
+                      <strong>Instrument Serif</strong>
+                      <span>Editorial display · −0.03em</span>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Motion & Contrast Card -->
+                <div class="studio-card studio-card-paper">
+                  <div class="studio-card-head">
+                    <span class="mono-label">EASING CURVE</span>
+                    <span class="studio-pill">14.8:1 AAA</span>
+                  </div>
+                  <svg class="studio-curve" viewBox="0 0 220 72" fill="none" aria-hidden="true">
+                    <line x1="8" y1="64" x2="212" y2="64" stroke="currentColor" stroke-opacity="0.14" stroke-dasharray="3 3" />
+                    <line x1="8" y1="12" x2="212" y2="12" stroke="currentColor" stroke-opacity="0.14" stroke-dasharray="3 3" />
+                    <path d="M12 62 C 56 62, 76 12, 208 12" stroke="#5b9bff" stroke-width="2.2" stroke-linecap="round" />
+                    <circle cx="12" cy="62" r="4" fill="#f0f5ff" />
+                    <circle cx="208" cy="12" r="4.5" fill="#5b9bff" />
+                  </svg>
+                  <div class="studio-card-foot">
+                    <span class="mono-label">cubic-bezier(0.22, 1, 0.36, 1)</span>
+                  </div>
+                </div>
+
+                <!-- Tactile Anodized Dial + Spacing Rhythm -->
+                <div class="studio-bottom-row">
+                  <div class="studio-card studio-card-dial" aria-hidden="true">
+                    <div class="dial-ring">
+                      <div class="dial-knob">
+                        <span class="dial-marker"></span>
+                      </div>
+                    </div>
+                    <span class="mono-label">TACTILE UI</span>
+                  </div>
+
+                  <div class="studio-card studio-card-tokens">
+                    <span class="mono-label">SPATIAL RHYTHM</span>
+                    <div class="rhythm-bars">
+                      <div><i style="width: 24%"></i><span>8px</span></div>
+                      <div><i style="width: 48%"></i><span>16px</span></div>
+                      <div><i style="width: 76%"></i><span>24px</span></div>
+                      <div><i style="width: 100%"></i><span>48px</span></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <figcaption class="hero-caption">
+              <span class="mono-label">CRAFT STUDY · 00</span>
+              <span>Form follows cognitive clarity</span>
+            </figcaption>
+          </figure>
+          <div class="floating-badge" aria-hidden="true">
+            <span class="mono-label">WCAG AA+</span>
+            <span class="floating-badge-text">Human-centered systems</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Collaborators Strip -->
+    <section class="collaborators" aria-label="Selected clients and teams">
+      <div class="container collaborators-inner">
+        <span class="mono-label">Trusted by product teams at</span>
+        <ul class="logo-row">
+          <li>Meridian</li>
+          <li>Vespera Health</li>
+          <li>Kinetik Audio</li>
+          <li>Looma OS</li>
+          <li>Northstar Labs</li>
+          <li>Arcadia AI</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Selected Work Section -->
+    <section class="section work-section" id="work">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker mono-label">01 / SELECTED WORK</span>
+            <h2 class="section-title">Case studies built for measurable clarity.</h2>
+          </div>
+          <div class="filter-bar" role="tablist" aria-label="Filter case studies">
+            <button class="filter-chip is-active" data-filter="all" role="tab" aria-selected="true">All (4)</button>
+            <button class="filter-chip" data-filter="product" role="tab" aria-selected="false">Product 0→1</button>
+            <button class="filter-chip" data-filter="systems" role="tab" aria-selected="false">Design Systems</button>
+            <button class="filter-chip" data-filter="complex" role="tab" aria-selected="false">Complex Workflows</button>
+          </div>
+        </div>
+
+        <div class="cases-grid" id="casesGrid">
+          <!-- Case 01 -->
+          <article class="case-card case-card-featured reveal" data-category="product complex" data-case="meridian">
+            <div class="case-media">
+              <img src="assets/case-meridian.jpg" alt="Meridian Wealth tablet and smartphone fintech interface mockup" loading="lazy" />
+              <span class="case-index mono-label">01</span>
+            </div>
+            <div class="case-body">
+              <div class="case-meta">
+                <span class="mono-label">FINTECH · WEB &amp; iOS · 2026</span>
+                <span class="case-badge">+38% Task Completion</span>
+              </div>
+              <h3 class="case-title">Meridian Wealth</h3>
+              <p class="case-desc">
+                Re-architecting multi-currency portfolio allocation and tax-loss harvesting into a calm, high-trust interface for 140K+ private investors.
+              </p>
+              <div class="case-footer">
+                <ul class="case-tags">
+                  <li>UX Architecture</li>
+                  <li>Data Visualization</li>
+                  <li>iOS &amp; Web</li>
+                </ul>
+                <button class="case-trigger" type="button" data-open-case="meridian">
+                  <span>Read case study</span>
+                  <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                    <path d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Case 02 -->
+          <article class="case-card reveal" data-category="product complex" data-case="vespera">
+            <div class="case-media">
+              <img src="assets/case-vespera.jpg" alt="Vespera Health clinical triage laptop and wearable smartwatch UI mockup" loading="lazy" />
+              <span class="case-index mono-label">02</span>
+            </div>
+            <div class="case-body">
+              <div class="case-meta">
+                <span class="mono-label">HEALTHTECH · CLINICAL · 2025</span>
+                <span class="case-badge">2.1× Faster Intake</span>
+              </div>
+              <h3 class="case-title">Vespera Clinical Triage</h3>
+              <p class="case-desc">
+                Zero-friction bedside triage companion unifying live wearable vitals with calm, glanceable escalation alerts for emergency nursing teams.
+              </p>
+              <div class="case-footer">
+                <ul class="case-tags">
+                  <li>Field Research</li>
+                  <li>Tablet &amp; Watch</li>
+                  <li>Accessibility</li>
+                </ul>
+                <button class="case-trigger" type="button" data-open-case="vespera">
+                  <span>Read case study</span>
+                  <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                    <path d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Case 03 -->
+          <article class="case-card reveal" data-category="complex" data-case="kinetik">
+            <div class="case-media">
+              <img src="assets/case-kinetik.jpg" alt="Kinetik Studio ultrawide dark-mode spatial audio interface mockup" loading="lazy" />
+              <span class="case-index mono-label">03</span>
+            </div>
+            <div class="case-body">
+              <div class="case-meta">
+                <span class="mono-label">CREATIVE TOOLS · DESKTOP · 2025</span>
+                <span class="case-badge">+52% Session Depth</span>
+              </div>
+              <h3 class="case-title">Kinetik Spatial DAW</h3>
+              <p class="case-desc">
+                Precision 3D audio mixing canvas engineered to reduce visual fatigue during 10-hour studio sessions with keyboard-first micro-interactions.
+              </p>
+              <div class="case-footer">
+                <ul class="case-tags">
+                  <li>Pro Tooling</li>
+                  <li>Motion Craft</li>
+                  <li>Dark UI</li>
+                </ul>
+                <button class="case-trigger" type="button" data-open-case="kinetik">
+                  <span>Read case study</span>
+                  <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                    <path d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Case 04 (Interactive Design System Sandbox Preview) -->
+          <article class="case-card case-card-featured reveal" data-category="systems product" data-case="looma">
+            <div class="case-media case-media-interactive">
+              <div class="token-sandbox" id="tokenSandbox" data-theme="ink">
+                <div class="sandbox-toolbar">
+                  <span class="mono-label">LOOMA.SYS · v3.2</span>
+                  <div class="sandbox-controls" role="group" aria-label="Preview token theme">
+                    <button type="button" class="sandbox-btn" data-sandbox-theme="stone">Stone</button>
+                    <button type="button" class="sandbox-btn is-active" data-sandbox-theme="ink">Navy</button>
+                    <button type="button" class="sandbox-btn" data-sandbox-theme="terra">Terra</button>
+                  </div>
+                </div>
+                <div class="sandbox-canvas">
+                  <div class="sandbox-card-mini">
+                    <div class="mini-row">
+                      <span class="mini-pill">tokens.surface.elevated</span>
+                      <span class="mini-status">AA 7.4:1</span>
+                    </div>
+                    <div class="mini-metric">420 Semantic Tokens</div>
+                    <div class="mini-bars">
+                      <span style="width: 82%"></span>
+                      <span style="width: 64%"></span>
+                      <span style="width: 91%"></span>
+                    </div>
+                  </div>
+                  <div class="sandbox-swatches">
+                    <div class="swatch-chip"><i class="sw-1"></i><span>canvas</span></div>
+                    <div class="swatch-chip"><i class="sw-2"></i><span>ink</span></div>
+                    <div class="swatch-chip"><i class="sw-3"></i><span>accent</span></div>
+                  </div>
+                </div>
+              </div>
+              <span class="case-index mono-label">04</span>
+            </div>
+            <div class="case-body">
+              <div class="case-meta">
+                <span class="mono-label">DESIGN SYSTEM · MULTI-BRAND · 2024</span>
+                <span class="case-badge">3.4× Faster UI Shipping</span>
+              </div>
+              <h3 class="case-title">Looma Token Architecture</h3>
+              <p class="case-desc">
+                Unified 420-token design language, Figma variable pipeline, and accessible React primitives powering four enterprise SaaS workspaces.
+              </p>
+              <div class="case-footer">
+                <ul class="case-tags">
+                  <li>Figma Variables</li>
+                  <li>Token Pipeline</li>
+                  <li>Component Specs</li>
+                </ul>
+                <button class="case-trigger" type="button" data-open-case="looma">
+                  <span>Read case study</span>
+                  <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                    <path d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Design Process Section -->
+    <section class="section process-section" id="process">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker mono-label">02 / PROCESS</span>
+            <h2 class="section-title">How ambiguity becomes a shipped system.</h2>
+          </div>
+          <p class="section-lead">
+            Every engagement follows a transparent cadence built around fast validation, crisp documentation, and tight engineering collaboration.
+          </p>
+        </div>
+
+        <div class="process-layout">
+          <div class="process-tabs" role="tablist" aria-label="Design process stages">
+            <button class="process-tab is-active" data-step="0" role="tab" aria-selected="true">
+              <span class="mono-label">01</span>
+              <span class="process-tab-title">Discover &amp; Frame</span>
+              <span class="process-tab-sub">Week 1–2</span>
+            </button>
+            <button class="process-tab" data-step="1" role="tab" aria-selected="false">
+              <span class="mono-label">02</span>
+              <span class="process-tab-title">Architecture &amp; Flows</span>
+              <span class="process-tab-sub">Week 2–3</span>
+            </button>
+            <button class="process-tab" data-step="2" role="tab" aria-selected="false">
+              <span class="mono-label">03</span>
+              <span class="process-tab-title">Visual Craft &amp; Motion</span>
+              <span class="process-tab-sub">Week 4–6</span>
+            </button>
+            <button class="process-tab" data-step="3" role="tab" aria-selected="false">
+              <span class="mono-label">04</span>
+              <span class="process-tab-title">Systems &amp; Handoff</span>
+              <span class="process-tab-sub">Week 6+</span>
+            </button>
+          </div>
+
+          <div class="process-panel" id="processPanel" role="tabpanel">
+            <div class="process-panel-head">
+              <span class="mono-label" id="processStageCode">STAGE 01 · DISCOVERY</span>
+              <h3 id="processStageTitle">Align on the sharpest problem before drawing a single frame.</h3>
+            </div>
+            <p class="process-panel-copy" id="processStageCopy">
+              I audit existing analytics, shadow real user workflows, and run concise stakeholder interviews to map friction points and define concrete success metrics.
+            </p>
+            <div class="process-columns">
+              <div>
+                <h4 class="mono-label">Key Activities</h4>
+                <ul class="process-list" id="processActivities">
+                  <li>Heuristic &amp; accessibility UX audit</li>
+                  <li>User interviews &amp; session synthesis</li>
+                  <li>North-star metric &amp; scope alignment</li>
+                </ul>
+              </div>
+              <div>
+                <h4 class="mono-label">Deliverables</h4>
+                <ul class="process-list" id="processDeliverables">
+                  <li>UX Friction &amp; Opportunity Matrix</li>
+                  <li>Jobs-to-be-Done Flow Map</li>
+                  <li>Prioritized Product Roadmap</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Capabilities & Stack Section -->
+    <section class="section capabilities-section" id="capabilities">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker mono-label">03 / CAPABILITIES</span>
+            <h2 class="section-title">Full-spectrum product craft.</h2>
+          </div>
+        </div>
+
+        <div class="capabilities-table">
+          <div class="cap-row reveal">
+            <div class="cap-index mono-label">01</div>
+            <h3 class="cap-name">Product Strategy &amp; UX</h3>
+            <p class="cap-summary">0→1 product definition, information architecture, multi-role user flows, usability testing, and conversion optimization.</p>
+            <div class="cap-tags"><span>IA</span><span>User Flows</span><span>Usability Tests</span></div>
+          </div>
+          <div class="cap-row reveal">
+            <div class="cap-index mono-label">02</div>
+            <h3 class="cap-name">Interface &amp; Visual Craft</h3>
+            <p class="cap-summary">Editorial typography, crisp spatial hierarchy, responsive web &amp; native iOS/Android patterns, and purposeful micro-interactions.</p>
+            <div class="cap-tags"><span>UI Direction</span><span>Data Viz</span><span>Motion Specs</span></div>
+          </div>
+          <div class="cap-row reveal">
+            <div class="cap-index mono-label">03</div>
+            <h3 class="cap-name">Design Systems</h3>
+            <p class="cap-summary">Scalable Figma variable architectures, multi-theme token pipelines, WCAG AA+ contrast compliance, and component governance.</p>
+            <div class="cap-tags"><span>Figma Variables</span><span>Tokens</span><span>WCAG AA+</span></div>
+          </div>
+          <div class="cap-row reveal">
+            <div class="cap-index mono-label">04</div>
+            <h3 class="cap-name">Prototyping &amp; Engineering Handoff</h3>
+            <p class="cap-summary">Interactive Figma &amp; coded HTML/CSS/React prototypes, edge-case state mapping, and side-by-side QA with engineering teams.</p>
+            <div class="cap-tags"><span>Interactive Prototypes</span><span>HTML/CSS</span><span>Dev QA</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About & Endorsements Section -->
+    <section class="section about-section" id="about">
+      <div class="container about-grid">
+        <div class="about-bio reveal">
+          <span class="section-kicker mono-label">04 / ABOUT</span>
+          <h2 class="section-title">Design that respects attention.</h2>
+          <p class="about-lead">
+            Over the past eight years, I’ve helped seed-stage startups and mature product organizations simplify dense data, modernize legacy workflows, and ship design systems that engineers genuinely enjoy building with.
+          </p>
+          <p class="about-copy">
+            I believe great UI feels inevitable in hindsight—every border, spacing step, and state transition earns its keep by lowering cognitive load.
+          </p>
+
+          <div class="timeline">
+            <div class="timeline-row">
+              <span class="mono-label">2023 — NOW</span>
+              <strong>Independent Principal UI/UX Designer</strong>
+              <span>Remote Worldwide</span>
+            </div>
+            <div class="timeline-row">
+              <span class="mono-label">2020 — 2023</span>
+              <strong>Staff Product Designer · Northstar Labs</strong>
+              <span>FinTech &amp; Systems</span>
+            </div>
+            <div class="timeline-row">
+              <span class="mono-label">2018 — 2020</span>
+              <strong>Product Designer · Studio K</strong>
+              <span>Digital Products</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonials-col">
+          <blockquote class="quote-card reveal">
+            <p>“Kamran has a rare ability to sit with messy domain complexity and emerge with an interface that feels calm, obvious, and two steps ahead of what our customers asked for.”</p>
+            <footer>
+              <strong>Elena Vance</strong>
+              <span class="mono-label">VP of Product · Meridian Wealth</span>
+            </footer>
+          </blockquote>
+
+          <blockquote class="quote-card reveal">
+            <p>“His Figma variable specs and edge-case documentation cut our frontend review cycles in half. Easily the most engineering-literate designer I’ve partnered with.”</p>
+            <footer>
+              <strong>Marcus Chen</strong>
+              <span class="mono-label">Staff Frontend Architect · Looma OS</span>
+            </footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact-section" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-info reveal">
+          <span class="section-kicker mono-label">05 / GET IN TOUCH</span>
+          <h2 class="contact-title">Have a complex product that deserves <em>clarity</em>?</h2>
+          <p class="contact-subtitle">
+            Taking on two select product design or design system engagements for Q1 2027. Share a quick brief and I’ll reply within 24 hours.
+          </p>
+
+          <div class="direct-contact">
+            <span class="mono-label">DIRECT EMAIL</span>
+            <div class="email-copy-row">
+              <a href="mailto:hello@kamrankhan.design" class="email-link">hello@kamrankhan.design</a>
+              <button type="button" class="btn-copy" id="copyEmailBtn" aria-label="Copy email address">
+                <span>Copy</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="contact-meta-grid">
+            <div>
+              <span class="mono-label">LOCATION</span>
+              <p>IST (UTC+5:30) · Remote EU/US</p>
+            </div>
+            <div>
+              <span class="mono-label">TYPICAL ENGAGEMENT</span>
+              <p>4–12 Weeks or Retainer</p>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form reveal" id="contactForm" novalidate>
+          <div class="form-group">
+            <span class="mono-label">PROJECT SCOPE</span>
+            <div class="scope-chips" role="group" aria-label="Select project scope">
+              <button type="button" class="scope-chip is-selected" data-scope="Product 0→1">Product 0→1</button>
+              <button type="button" class="scope-chip" data-scope="UX Redesign">UX Redesign</button>
+              <button type="button" class="scope-chip" data-scope="Design System">Design System</button>
+              <button type="button" class="scope-chip" data-scope="UX Audit">UX Audit</button>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="senderName" class="mono-label">YOUR NAME</label>
+              <input type="text" id="senderName" name="name" placeholder="Aria Patel" required />
+            </div>
+            <div class="form-group">
+              <label for="senderEmail" class="mono-label">WORK EMAIL</label>
+              <input type="email" id="senderEmail" name="email" placeholder="aria@company.com" required />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="projectBrief" class="mono-label">TELL ME ABOUT THE PRODUCT</label>
+            <textarea id="projectBrief" name="brief" rows="4" placeholder="What are you building, what's the core UX challenge, and what timeline are you aiming for?" required></textarea>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary btn-submit">
+              <span>Send inquiry</span>
+              <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M2.5 8H13.5M13.5 8L9 3.5M13.5 8L9 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+            <span class="form-note mono-label" id="formFeedback" role="status" aria-live="polite"></span>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <span class="brand-monogram">KK<span class="accent-dot">.</span></span>
+        <span class="mono-label">&copy; 2026 Kamran Khan. Crafted with precision.</span>
+      </div>
+      <div class="footer-links">
+        <a href="https://dribbble.com" target="_blank" rel="noopener noreferrer">Dribbble</a>
+        <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://x.com" target="_blank" rel="noopener noreferrer">X / Twitter</a>
+        <a href="https://read.cv" target="_blank" rel="noopener noreferrer">Read.cv</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Case Study Deep-Dive Modal -->
+  <div class="modal-backdrop" id="caseModal" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-panel">
+      <div class="modal-header">
+        <div>
+          <span class="mono-label" id="modalMeta">FINTECH · 2026</span>
+          <h2 class="modal-title" id="modalTitle">Case Study Title</h2>
+        </div>
+        <button type="button" class="modal-close" id="modalClose" aria-label="Close case study">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M5 5L15 15M15 5L5 15" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+      <div class="modal-body" id="modalBody">
+        <!-- Populated dynamically via script.js -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
